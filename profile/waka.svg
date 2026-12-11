@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="301.50600000000003"
+            width="296.9025"
             height="8"
             fill="#7355dd"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="301.50600000000003"
+            x="296.9025"
             y="0"
-            width="74.6325"
+            width="72.7725"
             height="8"
             fill="#858585"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="376.1385"
+            x="369.67499999999995"
             y="0"
-            width="65.5185"
+            width="70.3545"
             height="8"
             fill="#237346"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="441.65700000000004"
+            x="440.0295"
             y="0"
-            width="11.9505"
+            width="12.833999999999998"
             height="8"
             fill="#0060ac"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="453.6075"
+            x="452.8635"
             y="0"
-            width="5.254499999999999"
+            width="5.672999999999999"
             height="8"
             fill="#858585"
           />
@@ -186,9 +186,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="458.862"
+            x="458.5365"
             y="0"
-            width="3.4410000000000003"
+            width="3.627"
             height="8"
             fill="#292929"
           />
@@ -196,9 +196,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="462.303"
+            x="462.1635"
             y="0"
-            width="2.6504999999999996"
+            width="2.8364999999999996"
             height="8"
             fill="#083fa1"
           />
@@ -207,14 +207,14 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#7355dd" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C# - 4 hrs 40 mins
+        C# - 4 hrs 17 mins
       </text>
     </g>
   
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        XAML - 1 hr 9 mins
+        XAML - 1 hr 3 mins
       </text>
     </g>
   
